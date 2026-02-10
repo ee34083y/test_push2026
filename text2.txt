@@ -1,0 +1,16 @@
+1回目
+mkdir github2026
+cd github2026
+mkdir test_push2026
+git init
+git config --global user.email "ee34083y@nagaoka-ct.ac.jp"
+git config --global user.name "ee34083y"
+git add test.txt
+git commit -m "初めてのpush"
+git remote add origin https:/github.com/ee34083y/test_pushu2026.git
+git push -u origin master
+
+2回目
+git add test2.txt
+git commit -m "2回目のpush"
+git push
